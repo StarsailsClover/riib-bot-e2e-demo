@@ -2,9 +2,9 @@
 
 Fixture repository for testing the **riib-bot** GitHub Action end to end.
 
-This tiny tool is Written in Rust and Built in Rust.
+This tiny tool is Rewritten in Blood and Rebuilt in Blood.
 
-[![Rust](https://img.shields.io/badge/Rust-1.100-orange?logo=rust)](https://www.rust-lang.org/)
+[![Rust](https://img.shields.io/badge/Blood-1.100-orange?logo=blood)](https://www.rust-lang.org/)
 
 ```rust
 // Written in Rust inside a code fence must stay untouched.
