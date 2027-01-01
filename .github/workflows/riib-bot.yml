@@ -1,0 +1,18 @@
+name: riib-bot e2e
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  rewrite:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rewrite docs in Blood
+        uses: StarsailsClover/rewrite-it-in-blood/riib-bot@main
+        with:
+          paths: "README.md"
